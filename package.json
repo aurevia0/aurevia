@@ -1,0 +1,26 @@
+{
+  "name": "aurevia-capital-presentation-ready",
+  "version": "1.0.0",
+  "description": "Requires Node.js 24+ (uses the built-in `node:sqlite` module).",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aurevia0/aurevia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aurevia0/aurevia/issues"
+  },
+  "homepage": "https://github.com/aurevia0/aurevia#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "dotenv": "^18.0.10"
+  },
+  "type": "module"
+}
