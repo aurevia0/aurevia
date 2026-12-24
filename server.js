@@ -71,8 +71,6 @@ async function getAdminUsers() {
 
 const adminUser = process.env.ADMIN_USERNAME;
 const adminPassword = process.env.ADMIN_PASSWORD;
-console.log("Admin password loaded:", Boolean(adminPassword));
-console.log("Admin password length:", adminPassword?.length);
 
 if (!adminUser || !adminPassword || adminPassword.length < 12) {
   throw new Error(
@@ -238,14 +236,6 @@ const server = http.createServer(async (req, res) => {
     
     // LOGIN
     if (pathname === "/api/login" && req.method === "POST") {
-        console.log("ADMIN LOGIN CHECK:", {
-  enteredUsername: email,
-  configuredUsername: adminUser.trim().toLowerCase(),
-  usernameMatches: email === adminUser.trim().toLowerCase(),
-  passwordMatches: password === adminPassword,
-  enteredPasswordLength: password.length,
-  configuredPasswordLength: adminPassword.length
-});
       if (
         email === adminUser.trim().toLowerCase() &&
         password === adminPassword
